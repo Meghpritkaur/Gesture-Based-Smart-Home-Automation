@@ -68,9 +68,13 @@ Finger counting logic is applied
 Based on gesture:
 
 1 Finger → LED ON
+
 0 Finger → LED OFF
+
 2 Fingers → Fan ON
+
 3 Fingers → Fan OFF
+
 The system performs actions in real time
 
 ---
