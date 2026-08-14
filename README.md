@@ -82,8 +82,12 @@ The system performs actions in real time
 ## How to run this project
 
 Step 1: Install Dependencies
+
       pip install opencv-python mediapipe
+
+      
 Step 2: Run the Python File
+
       python main.py
 
 ---
